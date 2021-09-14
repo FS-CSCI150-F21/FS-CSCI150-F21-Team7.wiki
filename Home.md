@@ -1,2 +1,2 @@
-CSCI 150 wiki page
+<b>CSCI 150 wiki page
 
