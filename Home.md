@@ -1,2 +1,2 @@
-<b>CSCI 150 wiki page
+<b><font size = 30>CSCI 150 wiki page
 
