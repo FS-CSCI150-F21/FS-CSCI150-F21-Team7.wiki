@@ -1,1 +1,2 @@
-Welcome to the FS-CSCI150-F21-Team7 wiki!
+CSCI 150 wiki page
+
