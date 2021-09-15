@@ -1,2 +1,2 @@
-# 1.1 Purpose 
+**1.1 Purpose **
 Quotidian is a web-based game that rewards players in-game for completing real-life daily tasks such as making one's bed, brushing their teeth at night, or even reading a book for at least 15 minutes. Users will create an avatar that starts off with little to no "rewards," then ranges from in-game clothing, accessories, avatar emotions, and background. As the daily tasks are completed, the in-game rewards become more extravagant and rare, being only available to most productive people. The avatar profiles can be shared with other people and friends. 
