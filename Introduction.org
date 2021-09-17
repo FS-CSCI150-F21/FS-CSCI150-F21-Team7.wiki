@@ -13,7 +13,7 @@ Quotidian is a web-based game that rewards players in-game for completing real-l
 
 
 * 1.3 Definitions
-
+This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of CSCI 150 or anyone else who wish to view this project. This SRS document contains information on Team 7’s Project "Quotidian": the functionality, requirements, the specific requirements, features and other information regarding the creation of Project Quotidian.
 #+END_QUOTE
 #+BEGIN_QUOTE
 
