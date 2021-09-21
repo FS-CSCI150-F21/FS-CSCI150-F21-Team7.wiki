@@ -15,6 +15,35 @@ This program is designed for anyone who wants to become more productive. This ap
 * 1.3 Definitions
 This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of CSCI 150 or anyone else who wish to view this project. This SRS document contains information on Team 7’s Project "Quotidian": the functionality, requirements, the specific requirements, features and other information regarding the creation of Project Quotidian.
 #+END_QUOTE
+
+
 #+BEGIN_QUOTE
+* 2. Overall Description
+#+END_QUOTE
+#+BEGIN_QUOTE
+* 2.1 Product Overview
+Our main objective is to ensure our users will have an easily accessible schedule planner, so it makes their days easier, and more productive. Our focus is to make it as simple as waking up, setting a daily schedule, then as they complete their tasks, they can quickly check it off on their planner, and earn rewards as they do so. Using our planner, it will be a good source of encouragement, especially for students who constantly have new assignments, tests, or projects. 
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+* 2.2 product functionality
+
+Schedule
+The user will be able to set different type of tasks such as:
+* Daily tasks
+* Weekly tasks
+* Monthly tasks
+Throughout the day the user can mark off each task completed, as they mark each task they will be rewarded points. 
+
+Shop
+An in game shop that holds various types of items usable for their character such as:
+* Clothes
+* Hats, glasses
+* Different poses
+These items they purchase will be equippable and visible on their custom character.
+
+Level system
+Users will be able to see rankings among their friends and other users, the more tasks you complete and mark off, the more experience you earn and higher level you obtain. Your ranking will be displayed  on a leaderboard, and a good chance to show how productive they have been. 
 
 #+END_QUOTE
