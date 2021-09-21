@@ -31,16 +31,16 @@ Our main objective is to ensure our users will have an easily accessible schedul
 
 Schedule
 The user will be able to set different type of tasks such as:
-* Daily tasks
-* Weekly tasks
-* Monthly tasks
+ Daily tasks
+ Weekly tasks
+ Monthly tasks
 Throughout the day the user can mark off each task completed, as they mark each task they will be rewarded points. 
 
 Shop
 An in game shop that holds various types of items usable for their character such as:
-* Clothes
-* Hats, glasses
-* Different poses
+ Clothes
+ Hats, glasses
+ Different poses
 These items they purchase will be equippable and visible on their custom character.
 
 Level system
