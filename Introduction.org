@@ -6,14 +6,14 @@
 Quotidian is a web-based game that rewards players in-game for completing real-life daily tasks such as making one's bed, brushing their teeth at night, or even reading a book for at least 15 minutes. Users will create an avatar that starts off with little to no "rewards," then ranges from in-game clothing, accessories, avatar emotions, and background. As the daily tasks are completed, the in-game rewards become more extravagant and rare, being only available to most productive people. The avatar profiles can be shared with other people and friends. 
 
 * 1.2 Scope
-This program is designed for anyone who wants to become more productive. This application serves as a daily reminder with simple incentives to do simple tasks. Users will first be able to create a profile where they will enter their name and email then create a username and password. Users will then be led to another page where they have the option to enter their date of birth, a bio, and set a profile picture. All the information that the user enters to create a profile will be stored in the database server. Afterwards, the user will create a daily tasks list, where they will enter the tasks they want to get done. This information will also be stored in a database server. 
+This program is designed for anyone who wants to become more productive. This application serves as a daily reminder with simple incentives to do simple tasks. Users will first be able to create a profile where they will enter their name and email then create a username and password. Users will then be led to another page where they have the option to enter their date of birth, a bio, and set a profile picture. All the information that the user enters to create a profile will be stored in the database server. Afterward, the user will create a daily tasks list, where they will enter a day, time, and description of the task. This information will also be stored in a database server. 
 #+END_QUOTE
 #+BEGIN_QUOTE
 
 
 
 * 1.3 Definitions
-This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of CSCI 150 or anyone else who wish to view this project. This SRS document contains information on Team 7’s Project "Quotidian": the functionality, requirements, the specific requirements, features and other information regarding the creation of Project Quotidian.
+This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of CSCI 150 or anyone else who wishes to view this project. This SRS document contains information on Team 7’s Project "Quotidian": the functionality, requirements, the specific requirements, features, and other information regarding the creation of Project Quotidian.
 #+END_QUOTE
 
 
