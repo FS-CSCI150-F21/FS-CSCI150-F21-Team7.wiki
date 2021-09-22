@@ -30,7 +30,6 @@ Our main objective is to ensure our users will have an easily accessible schedul
 * 2.2 Product Functionality
 
 Schedule
-
 All users will be able to setup their own schedule, the user will be able to set different type of tasks as well such as: 
  1. Daily tasks
  2. Weekly tasks
