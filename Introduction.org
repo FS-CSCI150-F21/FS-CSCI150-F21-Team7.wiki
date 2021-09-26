@@ -1,6 +1,4 @@
-#+BEGIN_QUOTE
 * Introduction
-#+END_QUOTE
 
 ** 1.1 Purpose
 
@@ -18,9 +16,9 @@ This program is designed for anyone who wants to become more productive. This ap
 This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of CSCI 150 or anyone else who wishes to view this project. This SRS document contains information on Team 7’s Project "Quotidian": the functionality, requirements, the specific requirements, features, and other information regarding the creation of Project Quotidian.
 #+END_QUOTE
 
-#+BEGIN_QUOTE
-* 2 Overall Description
-#+END_QUOTE
+
+* Overall Description
+
 
 ** 2.1 Product Overview
 #+BEGIN_QUOTE
