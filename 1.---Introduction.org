@@ -16,7 +16,7 @@ This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of 
 #+END_QUOTE
 
 
-* 2 Overall Description
+* 2. Overall Description
 
 
 ** 2.1 Product Overview
