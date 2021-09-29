@@ -21,7 +21,7 @@ This wiki is intended for Professor Alex Liu, TA Amruta Wanare, and students of 
 
 ** 2.1 Product Overview
 #+BEGIN_QUOTE
-Our main objective is to ensure our users will have an easily accessible schedule planner, so it makes their days easier, and more productive. Our focus is to make it as simple as waking up, setting a daily schedule, then as they complete their tasks, they can quickly check it off on their planner, and earn rewards as they do so. Using our planner will be a good source of encouragement, especially for students who constantly have new assignments, tests, or projects. 
+Our main objective is to ensure our users will have an easily accessible schedule planner, so it makes their days easier, and more productive. Our focus is to make one's life easier right from the start of their day. The planner will serve as a simple task taking no more than 10 minutes of their morning. One will set up a daily schedule and then as they complete their tasks, they can quickly check it off on their planner, and earn rewards as they do so. Using our planner will be a good source of encouragement, especially for students who constantly have new assignments, tests, or projects. 
 #+END_QUOTE
 
 ** 2.2 Product Functionality
