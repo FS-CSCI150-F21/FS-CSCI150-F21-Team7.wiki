@@ -43,5 +43,6 @@ The points that you obtain through completing tasks will be usable in an in-game
 These items they purchase will be equippable and visible on their custom character. 
 
 Level system
+
 Users will be able to see rankings among their friends and other users, the more tasks you complete and mark off, the more experience you earn and higher level you obtain. Your ranking will be displayed on a leaderboard, and a good chance to show how productive they have been. 
 #+END_QUOTE
