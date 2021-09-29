@@ -27,6 +27,7 @@ Our main objective is to ensure our users will have an easily accessible schedul
 ** 2.2 Product Functionality
 #+BEGIN_QUOTE
 Schedule
+
 All users will be able to set up their own schedule, the user will be able to set different types of tasks as well such as: 
  * Daily tasks
  * Weekly tasks
@@ -34,6 +35,7 @@ All users will be able to set up their own schedule, the user will be able to se
 Throughout the day the user can mark off each task completed, as they mark each task they will be rewarded points. 
 
 Shop
+
 The points that you obtain through completing tasks will be usable in an in-game shop that holds various types of items usable for their character such as:
  * Clothes
  * Hats, glasses
