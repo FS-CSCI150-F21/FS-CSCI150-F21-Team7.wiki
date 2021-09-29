@@ -26,7 +26,7 @@ Our main objective is to ensure our users will have an easily accessible schedul
 
 ** 2.2 Product Functionality
 #+BEGIN_QUOTE
-Schedule
+*Schedule*
 
 All users will be able to set up their own schedule, the user will be able to set different types of tasks as well such as: 
  * Daily tasks
@@ -34,7 +34,7 @@ All users will be able to set up their own schedule, the user will be able to se
  * Monthly tasks
 Throughout the day the user can mark off each task completed, as they mark each task they will be rewarded points. 
 
-Shop
+*Shop*
 
 The points that you obtain through completing tasks will be usable in an in-game shop that holds various types of items usable for their character such as:
  * Clothes
@@ -42,7 +42,7 @@ The points that you obtain through completing tasks will be usable in an in-game
  * Different poses
 These items they purchase will be equippable and visible on their custom character. 
 
-Level system
+*Level system*
 
 Users will be able to see rankings among their friends and other users, the more tasks you complete and mark off, the more experience you earn and higher level you obtain. Your ranking will be displayed on a leaderboard, and a good chance to show how productive they have been. 
 #+END_QUOTE
