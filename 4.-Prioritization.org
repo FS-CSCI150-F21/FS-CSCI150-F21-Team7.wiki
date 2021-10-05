@@ -3,4 +3,4 @@
 |9/16|Create the Login page using HTML/CSS/Javascipt| Figure out the database and encryption needed for usernames and passwords|
 |9/21|Wireframe and Card sorting for layout| Decide on SQL or NoSQL implementation|
 |9/23|Registration page design and restructuring of login page| Integrating MongoDB for usernames and passwords|
-
+|9/28|UML Diagram| Wireframe|
