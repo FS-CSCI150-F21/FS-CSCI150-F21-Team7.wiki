@@ -4,3 +4,4 @@
 |9/21|Wireframe and Card sorting for layout| Decide on SQL or NoSQL implementation|
 |9/23|Registration page design and restructuring of login page| Integrating MongoDB for usernames and passwords|
 |9/28|UML Diagram| Wireframe|
+|10/12|Menu page|Continuation: Integrating MongoDB for usernames and passwords|
