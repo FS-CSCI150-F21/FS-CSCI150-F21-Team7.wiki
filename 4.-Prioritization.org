@@ -5,4 +5,4 @@
 |9/23|Registration page design and restructuring of login page| Integrating MongoDB for usernames and passwords|
 |9/28|UML Diagram| Wireframe|
 |10/12|Menu page|Continuation: Integrating MongoDB for usernames and passwords|
-|10/12|Designing the home page and task page|Linking username and password fields to the database|
+|10/19|Designing the home page and task page|Linking username and password fields to the database|
