@@ -46,6 +46,10 @@ The points that the user obtain through completing tasks will be usable in an in
  * Different poses
 These items they purchase will be equippable and visible on their custom character once equipped. 
 
+*Character Customization* 
+
+One of the main functions regarding our project is to have a customizable avatar for each user, the users can add new items they earn through leveling to their avatar. This is an important aspect of our project, because it allows alot more interaction between other users and friends they added. The avatar will be used across multiple pages within the website, and it is to serve as a type of motivation for users to finish their tasks.
+
 *Level system*
 
 Users will also be able to see rankings among their friends and other users, the more tasks they complete and mark off, the more experience they earn and the higher the level they can achieve. User's ranking will be displayed on a leaderboard allowing for a good chance to show how productive they have been. 
