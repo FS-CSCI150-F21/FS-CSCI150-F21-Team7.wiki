@@ -9,4 +9,4 @@
 |10/28|Friend & home page design|Firebase authentication for login|
 |11/9|Calendar UI|Setting up clickable buttons to navigate|
 |11/11|Setting up dashboard UI|Adding prioritized tasks to dashboard|
-|11/17|Creating the avatar page| Designing avatar features
+|11/17|Creating the avatar page| Designing avatar features|
