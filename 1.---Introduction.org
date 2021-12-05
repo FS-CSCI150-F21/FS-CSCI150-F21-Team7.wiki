@@ -28,11 +28,13 @@ While reading this wiki you may notice abbreviations such as: UI1, UI2, FR1, FR2
 
 ** 2.1 Product Overview
 #+BEGIN_QUOTE
-Our main objective is to ensure our users will have an easily accessible schedule planner, so it makes their days easier, and more productive. The planner will serve as a simple task-making/completing planner with a motiviation of an avatar. One will set up a daily schedule, and then as they complete their tasks, they can quickly check it off on their planner. Using our take page planner will be a good source of encouragement, especially for students who constantly have new assignments, tests, or projects and have a hard time keeping themselves on task. 
+Our main objective is to ensure our users will have an easily accessible schedule planner, so it makes their days easier, and more productive. The planner will serve as a simple task-making/completing planner with a motivational aspect of having each user create their own avatar. One will set up a daily schedule, and then as they complete their tasks, they can quickly check it off on their planner. Using our take page planner will be a good source of encouragement, especially for students who constantly have new assignments, tests, or projects and have a hard time keeping themselves on task. 
 #+END_QUOTE
 
 ** 2.2 Product Functionality
 #+BEGIN_QUOTE
+Once the user opens up the application, they will be directed to the login page where the user can either login if they are returning or register to make an account. After doing so the user will be redirected to the Homepage of the application where they can navigate the application using the navigation bar.
+
 *Schedule*
 
 All users will be able to set up their own schedule, the user will also be able to set different types of tasks as well such as: 
